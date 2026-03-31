@@ -1,7 +1,3 @@
-mod files;
-mod migration;
-mod pivot;
+// This file serves as a module entry point for the pet handling functionality.
 
-pub use files::generate_files;
-pub use migration::generate_migration;
-pub use pivot::generate_pivot_file;
+pub mod pet_handler;
